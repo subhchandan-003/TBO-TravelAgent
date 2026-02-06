@@ -1,0 +1,1 @@
+{"version":3,"file":"BundleCustomizer.d.ts","sourceRoot":"","sources":["BundleCustomizer.tsx"],"names":[],"mappings":"AAAA,OAAO,KAAmB,MAAM,OAAO,CAAC;AAExC,UAAU,qBAAqB;IAC7B,MAAM,EAAE,GAAG,CAAC;IACZ,WAAW,EAAE,CAAC,MAAM,EAAE,GAAG,KAAK,IAAI,CAAC;CACpC;AAED,eAAO,MAAM,gBAAgB,EAAE,KAAK,CAAC,EAAE,CAAC,qBAAqB,CAmJ5D,CAAC"}

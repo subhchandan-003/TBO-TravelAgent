@@ -1,0 +1,12 @@
+import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
+import { useForm } from 'react-hook-form';
+export const IntentForm = ({ onSubmit, loading }) => {
+    const { register, handleSubmit, watch } = useForm({
+        defaultValues: {
+            query: 'Goa, 5 nights, 2 adults + 1 child, budget ₹60k, beach, mid-Dec, flexible dates',
+        },
+    });
+    const query = watch('query');
+    return (_jsxs("div", { className: "max-w-2xl mx-auto", children: [_jsx("h2", { className: "text-2xl font-bold mb-6 text-gray-800", children: "Step 1: Describe Your Travel Intent" }), _jsxs("form", { onSubmit: handleSubmit((data) => onSubmit(data.query)), children: [_jsxs("div", { className: "mb-6", children: [_jsx("label", { className: "block text-sm font-medium text-gray-700 mb-2", children: "Travel Query (Natural Language)" }), _jsx("textarea", { ...register('query'), rows: 4, placeholder: "E.g., Goa beach vacation for 2 adults and 1 child, 5 nights, budget \u20B960k, mid-December, flexible dates", className: "w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-indigo-500 focus:border-transparent" }), _jsx("p", { className: "text-xs text-gray-500 mt-2", children: "Describe destination, dates, travelers, budget, preferences, and constraints" })] }), _jsxs("div", { className: "mb-6 p-4 bg-blue-50 rounded-lg border border-blue-200", children: [_jsx("h3", { className: "font-semibold text-blue-900 mb-3", children: "Example Queries:" }), _jsxs("ul", { className: "space-y-2 text-sm text-blue-800", children: [_jsx("li", { children: "\u2713 \"Bangkok, 7 nights, 2 adults, luxury hotels, January, \u20B91,50,000 budget\"" }), _jsx("li", { children: "\u2713 \"Jaipur heritage tour, 3 nights, family with 2 kids, mid-budget, February\"" }), _jsx("li", { children: "\u2713 \"Bali adventure trip, 10 days, couple, water sports, March-April, flexible budget\"" })] })] }), _jsx("button", { type: "submit", disabled: loading || !query.trim(), className: "w-full bg-indigo-600 text-white py-3 rounded-lg font-semibold hover:bg-indigo-700 transition disabled:bg-gray-400 disabled:cursor-not-allowed", children: loading ? 'Processing...' : 'Generate Travel Bundles' })] })] }));
+};
+//# sourceMappingURL=IntentForm.js.map

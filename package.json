@@ -1,0 +1,24 @@
+{
+  "name": "tbo-travelagent",
+  "version": "1.0.0",
+  "description": "TBO TravelAgent™ - AI-powered B2B travel assistant for automated planning, bundling, quoting & booking",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "build": "cd backend && npm run build && cd ../frontend && npm run build",
+    "start": "cd backend && npm start"
+  },
+  "keywords": [
+    "travel",
+    "b2b",
+    "ai-assistant",
+    "booking",
+    "travel-packages"
+  ],
+  "author": "TBO Tech Team",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.0.0"
+  }
+}
